@@ -1,0 +1,9 @@
+# Freebuff Desktop (local tool folder)
+.freebuff/
+
+# Build output
+build/
+out/
+.vs/
+*.user
+*.suo
