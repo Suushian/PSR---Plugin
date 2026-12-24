@@ -9,7 +9,7 @@
 | سیستم ساخت | CMake |
 | کامپایلر (ویندوز) | MSVC (Visual Studio 2022) |
 | هدف | ویندوز x64، فرمت VST3 |
-| IDE پیشنهادی | Visual Studio یا VS Code |
+| IDE | Visual Studio یا VS Code |
 | بیلد و تست خودکار | GitHub Actions (ویندوز) |
 
 جزئیات CI و تست در [08-testing-ci.md](08-testing-ci.md) آمده است.
